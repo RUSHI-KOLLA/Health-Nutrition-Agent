@@ -144,7 +144,7 @@ O(log n):  7 operations
 O(n):      100 operations
 O(n log n): 700 operations
 O(n²):     10,000 operations
-O(2ⁿ):     1,267,650,600,228,229,401,496,703,205,376 operations (!!!!)
+O(2ⁿ):     ≈1.27 × 10^30 operations (astronomically large!)
 ```
 
 ---
@@ -242,8 +242,8 @@ def factorial(n):
 
 ### Articles (10-15 minutes read)
 1. **"A beginner's guide to Big O notation"** by Rob Bell
-2. **"Big-O Notation Explained"** on Interview Cake
-3. **"Know Thy Complexities!"** by Big-O Cheat Sheet
+2. **"Big-O Notation Explained"** on Interview Cake (interviewcake.com)
+3. **"Know Thy Complexities!"** by Big-O Cheat Sheet (bigocheatsheet.com)
 
 ---
 
@@ -300,7 +300,7 @@ def factorial(n):
 4. **Draw it out** - visualize how your algorithm processes data
 5. **Teach someone** - explaining solidifies understanding
 
-**Time to proficiency:** With focused practice, you can master Big O fundamentals in **5-7 days**!
+**Time to proficiency:** With focused practice, most learners can grasp Big O fundamentals in **5-7 days** (varies by individual background and time commitment).
 
 ---
 
