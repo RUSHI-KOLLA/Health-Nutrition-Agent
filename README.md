@@ -88,6 +88,10 @@ https://github.com/user-attachments/assets/ea6b67d0-e9fe-4962-961a-6af67d59bffe
 
 
 
+# Additional Resources
+
+📚 **[Big O Notation Learning Guide](BIG_O_GUIDE.md)** - A comprehensive guide to understanding algorithm complexity and Big O notation. Perfect for quick learning and interview preparation!
+
 # Author
 
 **Kolla Rushikesh**
